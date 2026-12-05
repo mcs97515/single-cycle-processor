@@ -1,0 +1,58 @@
+gcc -Wall cache.c -o cache.out
+
+=== unit_conflict -s 16 -a 1 -l 16 -mp 30
+  execution time               expected 124          got 124          ok
+  load_misses                  expected 4            got 4            ok
+  load_hits                    expected 0            got 0            ok
+
+=== unit_conflict -s 16 -a 2 -l 16 -mp 30
+  execution time               expected 64           got 64           ok
+  load_misses                  expected 2            got 2            ok
+  load_hits                    expected 2            got 2            ok
+
+=== unit_dirty -s 16 -a 1 -l 16 -mp 30
+  execution time               expected 64           got 64           ok
+  dirty evictions              expected 1            got 1            ok
+  store_misses                 expected 1            got 1            ok
+  load_misses                  expected 1            got 1            ok
+
+=== unit_clean -s 16 -a 1 -l 16 -mp 30
+  execution time               expected 62           got 62           ok
+  dirty evictions              expected 0            got 0            ok
+
+=== unit_block -s 16 -a 1 -l 16 -mp 30
+  execution time               expected 65           got 65           ok
+  load_misses                  expected 2            got 2            ok
+  load_hits                    expected 2            got 2            ok
+  store_hits                   expected 1            got 1            ok
+
+=== unit_lru4 -s 16 -a 4 -l 16 -mp 30
+  execution time               expected 219          got 219          ok
+  load_misses                  expected 7            got 7            ok
+  load_hits                    expected 2            got 2            ok
+
+=== unit_lru8 -s 16 -a 8 -l 16 -mp 30
+  execution time               expected 343          got 343          ok
+  load_misses                  expected 11           got 11           ok
+  load_hits                    expected 2            got 2            ok
+
+=== reject -s 20 -a 1 -l 16 -mp 30
+  exit status                  expected 1            got 1            ok
+  error printed                expected yes          got yes          ok
+
+=== reject -s 16 -a 3 -l 16 -mp 30
+  exit status                  expected 1            got 1            ok
+  error printed                expected yes          got yes          ok
+
+=== reject -s 16 -a 1 -l 8 -mp 30
+  exit status                  expected 1            got 1            ok
+  error printed                expected yes          got yes          ok
+
+=== reject -s 16 -a 1 -l 16 -mp 0
+  exit status                  expected 1            got 1            ok
+  error printed                expected yes          got yes          ok
+
+=== test -s 0 -mp 30
+  execution time               expected 185          got 185          ok
+
+Unit tests: 31 values match, 0 mismatched

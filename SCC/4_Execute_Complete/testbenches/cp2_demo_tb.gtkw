@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave save file for cp2_demo_tb (the CP2 demo program re-run on the CP4
+[*] core). Opened automatically by `make run TB=cp2_demo_tb`. Zoom to fit:
+[*] pc goes 0x00 0x04 0x08 0x0C 0x18 -- the B at 0x10 is taken by look-ahead
+[*] while the ADD at 0x0C executes (predict_taken = 1 there), so neither the B
+[*] nor the poison word at 0x14 ever uses a clock.
+[*]
+@200
+-Control
+@28
+cp2_demo_tb.clk
+cp2_demo_tb.rst
+cp2_demo_tb.halt_f
+@200
+-Fetch
+@22
+cp2_demo_tb.dut.u_scc.inst_mem_addr_v[31:0]
+cp2_demo_tb.inst_mem_v[31:0]
+@820
+cp2_demo_tb.instr_ascii[255:0]
+@200
+-Look-ahead prediction
+@22
+cp2_demo_tb.dut.inst_mem2_addr_v[31:0]
+cp2_demo_tb.dut.inst_mem2_v[31:0]
+@28
+cp2_demo_tb.dut.u_scc.u_if.predict_taken

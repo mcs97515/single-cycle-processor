@@ -1,0 +1,65 @@
+
+=== test -s 16 -a 1 -l 16 -mp 30
+  execution time               expected 151          got 151          ok
+  misses                       expected 4            got 4            ok
+  hits                         expected 3            got 3            ok
+
+=== test -s 32 -a 4 -l 32 -mp 30
+  execution time               expected 151          got 151          ok
+  instructions                 expected 31           got 31           ok
+  memory accesses              expected 7            got 7            ok
+  overall miss rate            expected 0.57         got 0.57         ok
+  read miss rate               expected 0.60         got 0.60         ok
+  total CPI                    expected 4.87         got 4.87         ok
+  average memory access time   expected 17.14        got 17.14        ok
+  dirty evictions              expected 0            got 0            ok
+  load_misses                  expected 3            got 3            ok
+  store_misses                 expected 1            got 1            ok
+  load_hits                    expected 2            got 2            ok
+  store_hits                   expected 1            got 1            ok
+
+=== art -a 1 -s 16 -l 16 -mp 30
+  execution time               expected 21857966     got 21857966     ok
+  instructions                 expected 5136716      got 5136716      ok
+  memory accesses              expected 1957764      got 1957764      ok
+  overall miss rate            expected 0.28         got 0.28         ok
+  read miss rate               expected 0.30         got 0.30         ok
+  memory CPI                   expected 3.26         got 3.26         ok
+  total CPI                    expected 4.26         got 4.26         ok
+  average memory access time   expected 8.54         got 8.54         ok
+  dirty evictions              expected 60540        got 60540        ok
+  load_misses                  expected 523277       got 523277       ok
+  store_misses                 expected 30062        got 30062        ok
+  load_hits                    expected 1208606      got 1208606      ok
+  store_hits                   expected 195819       got 195819       ok
+
+=== art -s 32 -a 4 -l 32 -mp 30
+  execution time               expected 20127356     got 20127356     ok
+  instructions                 expected 5136716      got 5136716      ok
+  memory accesses              expected 1957764      got 1957764      ok
+  overall miss rate            expected 0.25         got 0.25         ok
+  read miss rate               expected 0.27         got 0.27         ok
+  total CPI                    expected 3.92         got 3.92         ok
+  average memory access time   expected 7.66         got 7.66         ok
+  dirty evictions              expected 60015        got 60015        ok
+  load_misses                  expected 475672       got 475672       ok
+  store_misses                 expected 20015        got 20015        ok
+  load_hits                    expected 1256211      got 1256211      ok
+  store_hits                   expected 205866       got 205866       ok
+
+=== mcf -a 8 -s 64 -l 32 -mp 42
+  execution time               expected 143963250    got 143963250    ok
+  instructions                 expected 19999998     got 19999998     ok
+  memory accesses              expected 6943857      got 6943857      ok
+  overall miss rate            expected 0.42         got 0.42         ok
+  read miss rate               expected 0.36         got 0.36         ok
+  memory CPI                   expected 6.20         got 6.20         ok
+  total CPI                    expected 7.20         got 7.20         ok
+  average memory access time   expected 17.85        got 17.85        ok
+  dirty evictions              expected 995694       got 995694       ok
+  load_misses                  expected 2036666      got 2036666      ok
+  store_misses                 expected 867426       got 867426       ok
+  load_hits                    expected 3552806      got 3552806      ok
+  store_hits                   expected 486959       got 486959       ok
+
+CP1 check: 53 values match, 0 mismatched

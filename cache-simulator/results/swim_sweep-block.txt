@@ -1,0 +1,72 @@
+=== swim -s 128 -a 8 -l 32 -mp 32
+Cache parameters:
+Cache Size (KB)			128
+Cache Associativity		8
+Cache Block Size (bytes)	32
+Miss penalty (cyc)		32
+Clock rate (GHz)		2.00
+
+Simulation results:
+	execution time 11336606 cycles
+	elapsed time 7085378.75 ns
+	effective clock rate 1.60 GHz
+	instructions 5002552
+	memory accesses 1520886
+	overall miss rate 0.13
+	read miss rate 0.08
+	memory CPI 1.27
+	total CPI 2.27
+	average memory access time 4.16 cycles
+	dirty evictions 106771
+	load_misses 82559
+	store_misses 108707
+	load_hits 1003835
+	store_hits 325785
+=== swim -s 128 -a 8 -l 64 -mp 36
+Cache parameters:
+Cache Size (KB)			128
+Cache Associativity		8
+Cache Block Size (bytes)	64
+Miss penalty (cyc)		36
+Clock rate (GHz)		2.00
+
+Simulation results:
+	execution time 8552766 cycles
+	elapsed time 5345478.75 ns
+	effective clock rate 1.60 GHz
+	instructions 5002552
+	memory accesses 1520886
+	overall miss rate 0.06
+	read miss rate 0.04
+	memory CPI 0.71
+	total CPI 1.71
+	average memory access time 2.33 cycles
+	dirty evictions 53389
+	load_misses 41295
+	store_misses 54356
+	load_hits 1045099
+	store_hits 380136
+=== swim -s 128 -a 8 -l 128 -mp 42
+Cache parameters:
+Cache Size (KB)			128
+Cache Associativity		8
+Cache Block Size (bytes)	128
+Miss penalty (cyc)		42
+Clock rate (GHz)		2.00
+
+Simulation results:
+	execution time 7065310 cycles
+	elapsed time 4415818.75 ns
+	effective clock rate 1.60 GHz
+	instructions 5002552
+	memory accesses 1520886
+	overall miss rate 0.03
+	read miss rate 0.02
+	memory CPI 0.41
+	total CPI 1.41
+	average memory access time 1.36 cycles
+	dirty evictions 26697
+	load_misses 20662
+	store_misses 27180
+	load_hits 1065732
+	store_hits 407312

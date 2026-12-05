@@ -1,0 +1,33 @@
+[*]
+[*] GTKWave save file for bubble_sort_tb (CP4 demo). Opened automatically by
+[*] `make run TB=bubble_sort_tb`. Zoom to fit to see the whole run: a0-a9
+[*] (the array at 0x400) go from 5 3 7 1 4 9 6 8 2 10 to 1..10, then HALT.
+[*]
+@200
+-Control
+@28
+bubble_sort_tb.clk
+bubble_sort_tb.rst
+bubble_sort_tb.clk_en
+bubble_sort_tb.halt_f
+@200
+-Fetch
+@22
+bubble_sort_tb.pc[31:0]
+bubble_sort_tb.inst_mem_v[31:0]
+@28
+bubble_sort_tb.dut.u_scc.u_if.predict_taken
+bubble_sort_tb.dut.u_scc.cond_taken
+@200
+-Array at 0x400
+@24
+bubble_sort_tb.a0[31:0]
+bubble_sort_tb.a1[31:0]
+bubble_sort_tb.a2[31:0]
+bubble_sort_tb.a3[31:0]
+bubble_sort_tb.a4[31:0]
+bubble_sort_tb.a5[31:0]
+bubble_sort_tb.a6[31:0]
+bubble_sort_tb.a7[31:0]
+bubble_sort_tb.a8[31:0]
+bubble_sort_tb.a9[31:0]

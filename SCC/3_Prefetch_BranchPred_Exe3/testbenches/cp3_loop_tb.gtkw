@@ -1,0 +1,39 @@
+[*]
+[*] GTKWave save file for cp3_loop_tb (CP3 demo). Opened automatically by
+[*] `make run TB=cp3_loop_tb`. Zoom to fit to see the whole run; the
+[*] zero-cycle branch is the PC step 0x28 -> 0x04 at about 215-255 ns.
+[*]
+@200
+-Control
+@28
+cp3_loop_tb.clk
+cp3_loop_tb.rst
+cp3_loop_tb.clk_en
+cp3_loop_tb.halt_f
+@200
+-Fetch
+@22
+cp3_loop_tb.pc[31:0]
+cp3_loop_tb.inst_mem_v[31:0]
+@820
+cp3_loop_tb.instr_ascii[191:0]
+@200
+-Prefetch / branch prediction
+@22
+cp3_loop_tb.dut.inst_mem2_addr_v[31:0]
+cp3_loop_tb.dut.inst_mem2_v[31:0]
+@28
+cp3_loop_tb.dut.u_scc.predict_taken
+cp3_loop_tb.dut.u_scc.cond_taken
+@22
+cp3_loop_tb.dut.u_scc.branch_target[31:0]
+@200
+-Registers / flags / R2DATA
+@24
+cp3_loop_tb.r0[31:0]
+cp3_loop_tb.r1[31:0]
+cp3_loop_tb.r2[31:0]
+@28
+cp3_loop_tb.nzcv[3:0]
+@22
+cp3_loop_tb.r2data[31:0]

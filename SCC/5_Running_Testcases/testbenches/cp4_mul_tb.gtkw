@@ -1,0 +1,38 @@
+[*]
+[*] GTKWave save file for cp4_mul_tb (CP4 multiply demo). Opened automatically
+[*] by `make run TB=cp4_mul_tb`. Zoom to fit for the whole run; zoom in on one
+[*] u_entry pulse to see a single multiply: PC holds while u_running is high,
+[*] u_pc steps through the microcode ROM, and at u_exit the product lands in
+[*] Rd (low word) and R12 (high word).
+[*]
+@200
+-Control
+@28
+cp4_mul_tb.clk
+cp4_mul_tb.rst
+cp4_mul_tb.halt_f
+@200
+-Fetch
+@22
+cp4_mul_tb.pc[31:0]
+cp4_mul_tb.inst_mem_v[31:0]
+@200
+-Microcode handler
+@28
+cp4_mul_tb.u_entry
+cp4_mul_tb.u_running
+cp4_mul_tb.u_exit
+cp4_mul_tb.dut.u_scc.ucode_stall
+@22
+cp4_mul_tb.u_pc[31:0]
+cp4_mul_tb.u_inst[31:0]
+cp4_mul_tb.dut.u_scc.u_id.id_instruction[31:0]
+@200
+-Program registers / flags
+@22
+cp4_mul_tb.r0[31:0]
+cp4_mul_tb.r1[31:0]
+cp4_mul_tb.r2[31:0]
+cp4_mul_tb.r12[31:0]
+@28
+cp4_mul_tb.prog_nzcv[3:0]

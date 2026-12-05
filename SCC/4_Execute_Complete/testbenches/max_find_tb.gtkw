@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave save file for max_find_tb (CP4 second program). Opened
+[*] automatically by `make run TB=max_find_tb`. Zoom to fit: i counts 1..10
+[*] while a_i shows each element; max steps 23 -> 42 -> 99 (max_idx 0 -> 2
+[*] -> 5), min steps 23 -> -5 -> -31, sum ends at 210, then halt_f rises.
+[*]
+@200
+-Control
+@28
+max_find_tb.clk
+max_find_tb.rst
+max_find_tb.halt_f
+@200
+-Fetch
+@22
+max_find_tb.pc[31:0]
+max_find_tb.inst_mem_v[31:0]
+@200
+-Loop state (signed decimal)
+@424
+max_find_tb.i_idx[31:0]
+max_find_tb.a_i[31:0]
+max_find_tb.max[31:0]
+max_find_tb.max_idx[31:0]
+max_find_tb.min[31:0]
+max_find_tb.sum[31:0]

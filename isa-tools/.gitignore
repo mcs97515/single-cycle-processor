@@ -1,0 +1,31 @@
+# Rust build output (compiled binaries + every dependency's library files)
+# This is what's bloating the repo — Emulator/target/debug alone pulls in
+# a .pdb, .exe, and a full deps/ folder of compiled crates.
+target/
+
+# Python bytecode cache (Assembler / SelfChecker are plain .py scripts)
+__pycache__/
+*.pyc
+
+# Editor / OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Office lock files (created while a .docx/.xlsx/.pptx is open)
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+
+# Assembler / Emulator run output — regenerated every time you run the
+# toolchain, not source. Same generic names (output.mem, output.lst,
+# dataoutput.csv, memoutput.csv) turn up in Assembler/, Emulator/, and
+# several CP5_Testing/Testcases/Group*/ folders — leftovers from testing,
+# not deliberately committed data.
+output.mem
+output.lst
+dataoutput.csv
+memoutput.csv
+EmulatorOutput.csv
+SingleCycleOutput.txt
